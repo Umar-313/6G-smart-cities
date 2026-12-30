@@ -1,0 +1,37 @@
+# Large generated datasets (regenerate with: python scripts/generate_dataset.py)
+*.npz
+*.npy
+*.parquet
+*.csv.gz
+data/*
+!data/README.md
+!data/nodes_seed42.csv
+
+# Measured 5G traces of Raca et al. (third-party data, not redistributed)
+external_data/*
+!external_data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating systems, editors and temporary files
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.log
+.vscode/
+.idea/

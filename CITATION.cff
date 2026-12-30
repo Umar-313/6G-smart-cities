@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+type: software
+title: "Towards 6G-Enabled Smart Cities: Stochastic Multi-Service Traffic Synthesis and Complexity Characterization (code and data)"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: "Umar"
+    given-names: "Abdullah"
+  - family-names: "Nordin"
+    given-names: "Rosdiadee"
+  - family-names: "Aslam"
+    given-names: "Saad"
+  - family-names: "Hlaing"
+    given-names: "Ngu War"
+keywords:
+  - 6G
+  - smart cities
+  - synthetic network traffic
+  - stochastic traffic modelling
+  - long-range dependence
+  - complexity analysis
+# After the Zenodo release, add:  doi: 10.5281/zenodo.XXXXXXX
+preferred-citation:
+  type: article
+  title: "Towards 6G-Enabled Smart Cities: Stochastic Multi-Service Traffic Synthesis and Complexity Characterization"
+  journal: "Smart Cities"
+  publisher:
+    name: "MDPI"
+  year: 2026
+  status: submitted
+  authors:
+    - family-names: "Umar"
+      given-names: "Abdullah"
+    - family-names: "Nordin"
+      given-names: "Rosdiadee"
+    - family-names: "Aslam"
+      given-names: "Saad"
+    - family-names: "Hlaing"
+      given-names: "Ngu War"

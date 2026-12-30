@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Umar-313
+Copyright (c) 2026 Abdullah Umar, Rosdiadee Nordin, Saad Aslam, Ngu War Hlaing
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+Generated data
+
+The MIT License above covers the code. The generated data (the synthetic
+dataset and the files in data/, results/, excel/ and figures/) are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/.
+
+The measured 5G traces of Raca et al. are third-party data. They are not part
+of this repository and are not covered by these licenses.

@@ -1,7 +1,8 @@
-# 6G-smart-cities
 # Towards 6G-Enabled Smart Cities: Stochastic Multi-Service Traffic Synthesis and Complexity Characterization
 
 <!-- After the Zenodo release, replace the next line with:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+![Zenodo DOI: to be added](https://img.shields.io/badge/Zenodo%20DOI-to%20be%20added-lightgrey)
 ![Python 3.9](https://img.shields.io/badge/Python-3.9-blue)
 ![Code license: MIT](https://img.shields.io/badge/code-MIT-green)
 ![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green)
@@ -12,13 +13,13 @@ Code and results for the manuscript `smartcities-4734322`, submitted to *Smart C
 
 Openly available multi-service 6G traffic traces are scarce. This repository contains a synthetic traffic generator for five service profiles informed by the IMT-2030 usage scenarios of ITU-R M.2160, and a three-tier engine that characterizes the generated traffic.
 
-| Profile |                    Model |
-|---|---|
-| mMTC |                       Non-homogeneous Poisson process with diurnal modulation |
-| URLLC |                      Two-state Markov-modulated Poisson process |
-| eMBB |                       Pareto volume process |
-| Tactile Internet |           Gamma renewal process |
-| V2X | Weibull                renewal process with diurnal modulation |
+| Profile |                                  Model |
+                                                       |---|---|
+| mMTC |                     Non-homogeneous Poisson process with diurnal modulation |
+| URLLC |                    Two-state Markov-modulated Poisson process |
+| eMBB |                     Pareto volume process |
+| Tactile Internet |         Gamma renewal process |
+| V2X |                      Weibull renewal process with diurnal modulation |
 
 - **Tier 1** verifies the implementation against the analytic laws of the models.
 - **Tier 2** characterizes stationarity and temporal memory, with two estimators, shuffled surrogates and deseasonalization.
@@ -105,16 +106,16 @@ python scripts/verify_R1c.py --check
 
 Both ways overwrite the saved files. `run_final.py` keeps an existing `results/tier1_verification.csv`, so delete that file first if you want to recompute it.
 
-| Item |                             Tier |         Written by |                                      File |
-|---|---|---|---|
-| Table 7 (seed 42) |                  1 to 3 |      `run_final.py`, `make_figures.py` |              `results/table7_revised.csv` |
-| Table 7a (analytic laws) |            1 |           `run_final.py` |                                 `results/tier1_analytic.csv` |
-| Table 8 (30 seeds) |                  2 and 3 |     `run_robustness.py`, `make_figures.py` |         `results/table_robustness.csv` |
-| Table 9 (measured traces) |           - |           `external_check.py` |                 `results/external_5G_vs_eMBB.csv` |
-| Table S1 (sensitivity) |              2 and 3 |     `run_robustness.py`, `make_figures.py` |         `results/table_sensitivity.csv` |
-| Table S2 (window length) |            2 and 3 |      notebook |                                      `results/table_window_sweep.csv` |
-| Table S3 (extreme values) |            1 |           `run_final.py` |                                 `results/tier1_embb_w1_trimmed.csv` |
-| Figures 5 to 11, S1, S2 |               1 to 3 |       `make_figures.py` |                             `figures/` |
+| Item |                   Tier |                       Written by |                              File |
+                                                                                                        |---|---|---|---|
+| Table 7 (seed 42) |             1 to 3 |       `run_final.py`, `make_figures.py` |          `results/table7_revised.csv` |
+| Table 7a (analytic laws) |      1 |            `run_final.py` |                             `results/tier1_analytic.csv` |
+| Table 8 (30 seeds) |            2 and 3 |      `run_robustness.py`, `make_figures.py` |     `results/table_robustness.csv` |
+| Table 9 (measured traces) |     - |            `external_check.py` |                        `results/external_5G_vs_eMBB.csv` |
+| Table S1 (sensitivity) |        2 and 3 |     `run_robustness.py`, `make_figures.py` |      `results/table_sensitivity.csv` |
+| Table S2 (window length) |      2 and 3 |      notebook |                                   `results/table_window_sweep.csv` |
+| Table S3 (extreme values) |     1 |           `run_final.py` |                              `results/tier1_embb_w1_trimmed.csv` |
+| Figures 5 to 11, S1, S2 |       1 to 3 |       `make_figures.py` |                           `figures/` |
 
 For Table S2, `run_final.py` writes the values for each window to `results/window_sweep_seed42.csv`; the notebook also writes the summary table.
 
